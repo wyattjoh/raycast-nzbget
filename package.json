@@ -50,7 +50,7 @@
   "dependencies": {
     "@raycast/api": "^1.104.11",
     "@raycast/utils": "^2.2.3",
-    "undici": "^8.0.2"
+    "undici": "^8.14.1"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^2.1.1",
@@ -59,6 +59,14 @@
     "eslint": "^10.2.0",
     "prettier": "^3.8.1",
     "typescript": "^6.0.2"
+  },
+  "overrides": {
+    "@raycast/api": {
+      "esbuild": "^0.28.1"
+    },
+    "@oclif/core": {
+      "minimatch": "^11.0.8"
+    }
   },
   "scripts": {
     "build": "ray build",
